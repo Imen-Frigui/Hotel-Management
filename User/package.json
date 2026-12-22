@@ -13,7 +13,7 @@
     "express": "^4.22.1",
     "express-session": "^1.18.2",
     "keycloak-connect": "^23.0.1",
-    "mongodb": "6.3",
-    "mongoose": "^8.9.5"
+    "mongodb": "7.10",
+    "mongoose": "^9.13.6"
   }
 }
